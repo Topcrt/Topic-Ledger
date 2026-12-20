@@ -1,7 +1,0 @@
-{
-  "meta": {
-    "title": "对话分组 · Topic Ledger",
-    "description": "在右侧可拉出的搜索式索引抽屉中，把一个会话整理为编号主题组。可逐组隐藏，也可一键隐藏并可再次点击取消；原始记录和占用保持不变。",
-    "detail": "docs/DETAIL.md"
-  }
-}

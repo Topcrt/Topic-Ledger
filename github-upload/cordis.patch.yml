@@ -1,4 +1,0 @@
-- insert:
-    - id: topic-ledger
-      name: dsh-topic-ledger
-      config: {}
