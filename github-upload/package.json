@@ -1,0 +1,64 @@
+{
+  "name": "dsh-topic-ledger",
+  "version": "0.4.0",
+  "description": "A searchable right-sidebar index that groups a session's turns by topic, skips hidden groups at the next model request, and offers a reversible Hide all button.",
+  "license": "MIT",
+  "packageManager": "pnpm@11.28.5",
+  "keywords": ["deepseek-harness", "dsh-plugin", "conversation-topics", "context-management"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "src",
+    "tests",
+    "build.mjs",
+    "tsconfig.json",
+    "README.md",
+    "README.en.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE",
+    "pnpm-workspace.yaml",
+    "pnpm-lock.yaml"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "zod": "^4.1.0"
+  }
+}
