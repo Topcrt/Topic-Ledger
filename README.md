@@ -25,6 +25,8 @@ Topic Ledger 是一个面向 DeepSeek Harness（DSH）的开源插件。它把�
 - **逐组隐藏**：点击眼睛图标或卡片里的开关，只影响这一组。
 - **一键隐藏 / 取消一键隐藏**：一次隐藏当前所有可见组；再次点击只恢复这一批，不会放出手动隐藏的组。
 - **手动修正**：可以重命名分组、把整个回合移到另一个组，不需要重新调用模型。
+<img width="1205" height="957" alt="1" src="https://github.com/user-attachments/assets/738b6854-85bb-458d-9cf9-eadb8b228f67" />
+<img width="1232" height="951" alt="2" src="https://github.com/user-attachments/assets/717f50b6-bae6-4d7c-b9fa-4f627713017c" />
 
 ## 安装
 
